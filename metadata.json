@@ -1,0 +1,6 @@
+{
+  "name": "X & O Matchbook",
+  "description": "Two-player X and O game with custom player names, mark selection, and Google Sheets result logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
